@@ -73,6 +73,19 @@ Open the Power BI file in `05_Power_BI` using Microsoft Power BI Desktop.
 - State-level and seller-level comparisons are descriptive; they should not be interpreted as proof of causation.
 - The dataset is provided by Olist and is available publicly through Kaggle.
 
+## 📊 Power BI Dashboard Preview
+
+### 1. Executive Overview
+
+![Executive Overview](05_Power_BI/Dashboard_Screenshots/executive_overview_enhanced.png)
+
+### 2. Delivery Performance
+
+![Delivery Performance](05_Power_BI/Dashboard_Screenshots/delivery_performance_enhanced.png)
+
+### 3. Customer Experience
+
+![Customer Experience](05_Power_BI/Dashboard_Screenshots/customer_experience_enhanced.png)
 ## Author
 
 **Yash Ramesh Khedekar**
