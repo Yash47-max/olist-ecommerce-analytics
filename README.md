@@ -22,20 +22,40 @@ This project analyzes Olist's public Brazilian e-commerce dataset to answer prac
 
 ```text
 olist-ecommerce-analytics/
+│
 ├── 02_Python_Analysis/
 │   ├── 01_Data_Inspection_project.ipynb
 │   ├── 02_Data_Cleaning_project.ipynb
 │   ├── 03_Exploratory_Data_Analysis_project.ipynb
 │   └── intermediate/
 │       └── orders_cleaned.csv
+│
 ├── 03_Python_Exports/
-│   └── Analytical CSV outputs
+│   ├── category_revenue.csv
+│   ├── cleaned_orders.csv
+│   ├── delivery_satisfaction.csv
+│   ├── monthly_delivery.csv
+│   ├── payment_performance.csv
+│   ├── route_performance.csv
+│   ├── seller_performance.csv
+│   └── state_delivery.csv
+│
 ├── 04_SQL/
 │   ├── 01_olist_initial_setup.sql
 │   ├── 02_olist_database_setup.sql
 │   └── 03_olist_analysis_queries.sql
-└── 05_Power_BI/
-    └── Olist_Analytics_Dashboard.pbix
+│
+├── 05_Power_BI/
+│   ├── Olist_Analytics_Dashboard.pbix
+│   └── Dashboard_Screenshots/
+│       ├── executive_overview.png
+│       ├── delivery_performance.png
+│       ├── customer_experience.png
+│       ├── executive_overview_enhanced.png
+│       ├── delivery_performance_enhanced.png
+│       └── customer_experience_enhanced.png
+│
+└── README.md
 ```
 
 The original raw dataset files are not included in this repository. Download the **Brazilian E-Commerce Public Dataset by Olist** from [Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) and place the extracted CSV files in a folder named `01_Original_Dataset` at the project root, alongside the folders shown above.
